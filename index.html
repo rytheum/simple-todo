@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main role="main" class="container">
+        <section class="hero" aria-labelledby="hero-title hero-desc">
+            <h1 id="hero-title">TO-DO</h1>
+            <p id="hero-desc">A clean, elegant to-do list app to keep your day productive and balanced.</p>
+        </section>
+        <section aria-labelledby="todo-form-label" class="todo-input-section">
+            <form id="todo-form" aria-label="Add new to-do item">
+                <input id="todo-input" type="text" placeholder="Enter a task ..." aria-required="true"
+                    autocomplete="off" aria-describedby="max-tasks-warning" />
+                <button type="submit" aria-label="Add task">Add</button>
+            </form>
+            <div id="max-tasks-warning" role="alert" aria-live="assertive"></div>
+        </section>
+
+        <section aria-live="polite" aria-atomic="true" class="todo-list-box" aria-labelledby="todo-list-label"
+            role="region" tabindex="-1">
+            <ul id="todo-list" role="list" aria-label="To-do list"></ul>
+            <div id="empty-state">No tasks yet. Add tasks to organize your day!</div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
